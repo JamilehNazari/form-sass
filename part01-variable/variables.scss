@@ -1,0 +1,19 @@
+$x:blue;
+
+$bg-color:#ecbbbb;
+$color:#232323;
+$font-size:14px;
+body{
+    background-color:$bg-color ;
+}
+p{
+    color: $color;
+}
+span{
+    $color:green !global;
+    color: $color;
+}
+a{
+    color: $color;
+}
+

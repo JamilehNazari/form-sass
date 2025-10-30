@@ -1,0 +1,25 @@
+.navbar {
+  background-color: #ccc;
+  height: 50px;
+  padding: 0 16px;
+  ul {
+    li {
+      list-style: none;
+      margin-left: 16px;
+      display: inline-block;
+      a {
+        line-height: 50px;
+        // font-size: 18px;
+        color: #504f4f;
+        transition: color 05s ease;
+        font: {
+          size: 18px;
+          weight: 600px;
+        }
+        &:hover {
+          color: red;
+        }
+      }
+    }
+  }
+}

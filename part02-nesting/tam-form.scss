@@ -1,0 +1,94 @@
+$color: #007bff;
+.signin-page {
+  background-color: #f6f9fc;
+
+  .signin-card {
+    min-width: 400px;
+    border-radius: 15px;
+    background: #fff;
+
+    h3 {
+      color: #111;
+    }
+
+    .create-account {
+      color: $color;
+      font-weight: 500;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    form {
+      .form-control {
+        border-radius: 25px;
+        background-color: #f5f8fc;
+        border: none;
+        padding: 0.75rem 1rem;
+
+        &:focus {
+          box-shadow: none;
+          border: 1px solid $color;
+        }
+      }
+
+      .forgot-password {
+        color: #2a3cff;
+        font: {
+          weight: 500;
+          size: 0.9rem;
+        }
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+
+      .btn-primary {
+        border: {
+          radius: 25px;
+        }
+        margin-left: 240px;
+        border: none;
+        font-weight: 600;
+        background-color: $color;
+
+        &:hover {
+          background-color: darken($color, 5%);
+        }
+      }
+    }
+
+    .divider {
+      hr {
+        border-top: 1px solid #ddd;
+      }
+      span {
+        font-size: 0.9rem;
+      }
+    }
+
+    .social-login {
+      button {
+        border-radius: 25px;
+        border: 1px solid #ddd;
+        background-color: #f9f9f9;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        color: #111;
+
+        &:hover {
+          background-color: #f1f1f1;
+        }
+
+        .icon {
+          width: 20px;
+          height: 20px;
+        }
+      }
+    }
+  }
+}

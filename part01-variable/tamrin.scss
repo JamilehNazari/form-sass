@@ -1,0 +1,19 @@
+$color:rgb(74, 155, 255);
+$font-size:24px;
+$height:250px;
+$width:450px;
+$font-family1:serif;
+
+div{
+    border: 10px solid $color ;
+    height: $height;
+    width: $width;
+    margin: 250px auto;
+}
+p{
+    font-size:$font-size ;
+    text-align: center;
+    margin:100px auto;
+    color:$color ;
+    font-family: $font-family1;
+}

@@ -1,0 +1,14 @@
+div {
+  border: 10px solid rgb(74, 155, 255);
+  height: 250px;
+  width: 450px;
+  margin: 250px auto;
+}
+
+p {
+  font-size: 24px;
+  text-align: center;
+  margin: 100px auto;
+  color: rgb(74, 155, 255);
+  font-family: serif;
+}/*# sourceMappingURL=tamrin.css.map */
