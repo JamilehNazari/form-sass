@@ -1,0 +1,17 @@
+.btn {
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid #ccc;
+  color: #fff;
+  background-color: $color;
+  padding: 5px 16px;
+  border-radius: 3px;
+}
+.btn-success {
+  @extend .btn;
+  background-color: green;
+}
+.btn-info {
+  @extend .btn;
+  background-color: blue;
+}
