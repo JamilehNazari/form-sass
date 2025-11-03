@@ -1,0 +1,63 @@
+@mixin btn($color) {
+  font : {
+    size: 16px;
+    weight: 500;
+  }
+  border: 1px solid #ccc;
+  color: #fff;
+  background-color: $color;
+  padding: 5px 16px;
+  border-radius: 3px;
+}
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@mixin flex-position($justify-content, $align-items) {
+  display: flex;
+  justify-content: $justify-content;
+  align-items: $align-items;
+}
+@mixin flex-position-whit-default-value($justify-content:center,$align-items:center) {
+  display: flex;
+  justify-content: $justify-content;
+  align-items: $align-items;
+}
+.btn {
+  @include btn;
+}
+.btn-success {
+  @include btn(green);
+  // background-color: green;
+}
+.btn-info {
+  @include btn(blue);
+  // background-color:blue;
+}
+.btn-danger {
+  background-color: red;
+}
+.btn-warning {
+  background-color: orange;
+}
+.btn-dark {
+  background-color: black;
+}
+.btn-light {
+  background-color: #ccc;
+  color: #000;
+}
+.wrapper {
+  @include flex-center();
+}
+.x {
+  @include flex-position(space-between, center);
+}
+.y {
+  @include flex-position(space-around, end);
+}
+.z {
+  @include flex-position-whit-default-value(space-between,end);
+  transform: rotate(90deg);
+}

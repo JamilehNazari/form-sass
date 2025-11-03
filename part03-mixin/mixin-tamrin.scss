@@ -1,0 +1,35 @@
+// Mixin برای فونت
+@mixin font-style($size, $weight, $family) {
+  font-size: $size;
+  font-weight: $weight;
+  font-family: $family;
+}
+
+// Mixin برای رنگ متن
+@mixin text-color($color) {
+  color: $color;
+}
+
+// Mixin برای سنتر کردن کامل (Perfect Centering)
+@mixin perfect-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; // برای قرار گرفتن وسط صفحه
+  margin: 0;
+}
+
+// Mixin برای واکنش‌گرایی (Responsive Font)
+@mixin responsive-font($breakpoint, $new-size) {
+  @media (max-width: $breakpoint) {
+    font-size: $new-size;
+  }
+}
+
+// استفاده از mixin‌ها در h3
+h3 {
+  @include font-style(30px, 500, Arial);
+  @include text-color(violet);
+  @include perfect-center;
+  @include responsive-font(992px, 18px);
+}
